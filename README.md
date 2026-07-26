@@ -14,7 +14,7 @@ The project was developed as part of a Machine Learning assignment to demonstrat
 ---
 
 ## Dataset
-- **Link:** [text](https://www.kaggle.com/datasets/heptapod/titanic)
+- **Link:** [https://www.kaggle.com/datasets/heptapod/titanic](https://www.kaggle.com/datasets/heptapod/titanic)
 - **Dataset:** Titanic Survival Dataset
 - **Source:** Kaggle
 - **Records:** 1,309
